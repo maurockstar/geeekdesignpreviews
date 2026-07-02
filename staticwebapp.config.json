@@ -1,6 +1,6 @@
 {
   "routes": [
-    { "route": "/*", "allowedRoles": ["approved"] }
+    { "route": "/*", "allowedRoles": ["reader"] }
   ],
   "responseOverrides": {
     "401": { "redirect": "/.auth/login/aad", "statusCode": 302 }
